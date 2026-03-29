@@ -5,7 +5,9 @@ Repositori ini berisi eksperimen pemodelan deep learning menggunakan beberapa ar
 - DNN untuk klasifikasi teks sentimen.
 - CNN untuk klasifikasi citra.
 - RNN/LSTM untuk pemodelan data sekuens.
-- dataset : https://www.kaggle.com/datasets/phucthaiv02/butterfly-image-classification/data
+- dataset DNN : https://github.com/IndoNLP/indonlu/tree/master/dataset/smsa_doc-sentiment-prosa
+- dataset CNN : https://www.kaggle.com/datasets/phucthaiv02/butterfly-image-classification/data
+- dataset RNN : https://github.com/ranaroussi/yfinance
 
 ## Ringkasan Proyek
 
